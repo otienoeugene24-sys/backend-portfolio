@@ -125,7 +125,7 @@ h1 {
 </div>
 
 <div class="assignment">
-<a href="https://github.com/izayahmaina-ui/bookstore-api-lesson6" target="_blank">
+<a href="https://github.com/izayahmaina-ui/bookstore-api" target="_blank">
 <span class="badge">Lesson 6</span>
 <span>Error Handling &amp; Validation</span>
 <span class="lesson-topic">— HTTPException, Custom Validators, Global Handlers</span>
@@ -133,7 +133,7 @@ h1 {
 </div>
 
 <div class="assignment">
-<a href="https://github.com/izayahmaina-ui/health.track-api-lesson7" target="_blank">
+<a href="https://github.com/izayahmaina-ui/health.track-api" target="_blank">
 <span class="badge">Lesson 7</span>
 <span>User Authentication – JWT &amp; Password Hashing</span>
 <span class="lesson-topic">— JWT Tokens, bcrypt, Login/Register Endpoints</span>
@@ -157,7 +157,7 @@ h1 {
 </div>
 
 <div class="assignment">
-<a href="https://github.com/izayahmaina-ui/product-api-clouddeploy-lesson10" target="_blank">
+<a href="https://github.com/izayahmaina-ui/product-api-clouddeploy" target="_blank">
 <span class="badge">Lesson 10</span>
 <span>Testing &amp; Deployment (Cloud)</span>
 <span class="lesson-topic">— Pytest, CI/CD, Render Deployment</span>
